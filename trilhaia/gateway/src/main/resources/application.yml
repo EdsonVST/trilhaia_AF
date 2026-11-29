@@ -1,0 +1,27 @@
+server:
+  port: 8080
+spring:
+  application:
+    name: gateway
+  cloud:
+    gateway:
+      server:
+        webflux:
+          routes:
+            # A ordem importa: rotas específicas antes da genérica /api/**
+            - id: ia
+              uri: ${IA_URL:http://localhost:8082}
+              predicates:
+                - Path=/api/ia/**
+            - id: ml-info
+              uri: ${ML_URL:http://localhost:8000}
+              predicates:
+                - Path=/api/ml/modelo
+              filters:
+                - StripPrefix=2
+            - id: core
+              uri: ${CORE_URL:http://localhost:8081}
+              predicates:
+                - Path=/api/**
+trilhaia:
+  api-key: ${API_KEY:facens-demo}

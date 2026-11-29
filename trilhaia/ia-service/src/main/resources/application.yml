@@ -1,0 +1,16 @@
+server:
+  port: 8082
+spring:
+  application:
+    name: ia-service
+  main:
+    web-application-type: servlet
+trilhaia:
+  core:
+    url: ${CORE_URL:http://localhost:8081}
+  llm:
+    # Sem chave, o serviço roda em modo local (determinístico).
+    api-key: ${LLM_API_KEY:}
+    base-url: ${LLM_BASE_URL:https://api.openai.com}
+    completions-path: ${LLM_COMPLETIONS_PATH:/v1/chat/completions}
+    model: ${LLM_MODEL:gpt-4o-mini}

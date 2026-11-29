@@ -1,0 +1,22 @@
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, sans-serif; background: #f4f6fa; color: #1d2433; }
+header { background: #14355c; color: #fff; padding: 16px 24px; }
+header h1 { margin: 0; font-size: 22px; }
+header p { margin: 4px 0 0; opacity: .8; font-size: 14px; }
+nav { display: flex; flex-wrap: wrap; gap: 6px; padding: 12px 24px; background: #fff; border-bottom: 1px solid #dde2ec; }
+button { border: 0; border-radius: 6px; padding: 9px 14px; background: #1f6feb; color: #fff; cursor: pointer; }
+nav button { background: #e6ebf4; color: #1d2433; }
+nav button.ativa { background: #1f6feb; color: #fff; }
+main { max-width: 960px; margin: 0 auto; padding: 24px; }
+section { display: none; }
+section.ativa { display: block; }
+.card { background: #fff; border: 1px solid #dde2ec; border-radius: 10px; padding: 16px; margin-bottom: 16px; overflow-x: auto; }
+label { display: block; margin: 8px 0 2px; font-size: 13px; font-weight: 600; }
+label.linha { display: flex; gap: 8px; align-items: center; font-weight: 400; }
+input, select { width: 100%; padding: 8px; border: 1px solid #c5ccda; border-radius: 6px; }
+input[type=checkbox] { width: auto; }
+form button { margin-top: 12px; }
+table { width: 100%; border-collapse: collapse; font-size: 14px; }
+th, td { text-align: left; padding: 6px 8px; border-bottom: 1px solid #e6ebf4; }
+pre { white-space: pre-wrap; background: #f4f6fa; padding: 12px; border-radius: 6px; }
+#aviso { position: fixed; right: 16px; bottom: 16px; max-width: 420px; padding: 12px 16px; border-radius: 8px; background: #1d2433; color: #fff; display: none; }
