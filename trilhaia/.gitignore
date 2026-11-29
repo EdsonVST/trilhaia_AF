@@ -1,6 +1,0 @@
-.env
-target/
-__pycache__/
-*.joblib
-.idea/
-.vscode/
